@@ -1,61 +1,79 @@
-<div align="center">
+<p align="center"><img src="./assets/profile-banner.svg" alt="Product and Engineering — Building technology around real user needs" width="100%" /></p>
 
-<img src="assets/banner.png" alt="Raheel | Data Science × Product" width="100%" />
+<h1 align="center">Hi, I'm Arthur Holobaugh.</h1>
 
-Hi, I'm Raheel.
-Data Science @ The University of Texas at Dallas
+<p align="center"><strong>Computer Science @ UT Dallas</strong></p>
 
-I like finding patterns in data, understanding what people need, and turning those insights into useful products. My interests span analytics, machine learning, product strategy, and software development.
+<p align="center">
+  <img src="https://img.shields.io/badge/Product_Management-243b69?style=flat-square" alt="Product Management" />
+  <img src="https://img.shields.io/badge/Software_Development-137c79?style=flat-square" alt="Software Development" />
+  <img src="https://img.shields.io/badge/UI%2FUX_Design-6654a4?style=flat-square" alt="UI/UX Design" />
+</p>
 
-GitHub · Selected projects · LinkedIn
-</div>
+<p align="center">
+  Product-minded developer building software that makes complex decisions simpler.
+</p>
 
-Selected work
-DFW Crash Map
-An interactive look at where, when, and under what conditions traffic crashes happen across Dallas–Fort Worth, using TxDOT crash records.
+<p align="center">
+  Interested in frontend development, product management, and creating intuitive digital experiences.
+</p>
 
-Python · Streamlit · Pandas · PyDeck · Plotly
+<p align="center">
+  <a href="https://www.linkedin.com/in/arthurholobaugh/">LinkedIn</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/arthurholobaugh?tab=repositories">Projects</a>
+  &nbsp;·&nbsp;
+  <a href="mailto:arthurholobaugh@gmail.com">Contact</a>
+</p>
 
-Live dashboard · Source code
-<!-- To add a real screenshot: upload assets/dfw-crash-map.png and uncomment:
-![DFW Crash Map dashboard](assets/dfw-crash-map.png)
--->
+---
 
-MarketLens — Amazon Product Intelligence
-A product intelligence platform in development to help sellers understand competition, demand, profitability, and launch risk. I've worked on backend API validation and integration testing.
+## Featured Projects
 
-Python · FastAPI · Machine Learning · Product Analytics
-<!-- Add the correct team repository URL here once ready. -->
-<!-- Add a genuine project screenshot as assets/marketlens.png. -->
+A selection of projects at the intersection of software development, product thinking, and user experience.
 
-Source — Investigative Research
-A research application exploring claims, source relationships, and evidence timelines across news coverage. Currently an evolving project.
+### [MarketLens](https://github.com/arthurholobaugh/marketlens)  
+![AI & Data](https://img.shields.io/badge/AI_%26_Data-243b69?style=flat-square) ![In Development](https://img.shields.io/badge/In_Development-687289?style=flat-square)
+AI-powered product intelligence platform in development, designed to help Amazon sellers evaluate demand, competition, profitability, and launch risks.
 
-Next.js · TypeScript · FastAPI · Research Tools
+**Tech:** Python & JavaScript; React/Streamlit, FastAPI, and machine learning *(planned)*
 
-Source code
-<!-- Add a genuine screenshot as assets/source.png. -->
+### [Shopping Hub](https://github.com/arthurholobaugh/ShoppingHub)  
+![React](https://img.shields.io/badge/React-087ea4?style=flat-square) ![Human-Centered Design](https://img.shields.io/badge/Human--Centered_Design-6654a4?style=flat-square)
+Accessible shopping experience focused on intuitive product discovery, side-by-side comparison, and informed buying decisions.
 
-AI Stock Market Predictor
-An exploratory machine learning project using historical market data and predictive modeling.
+**Tech:** React · JavaScript · Vite
 
-Python · Scikit-learn · Pandas
-Beyond the code
-Nebula Labs — Product Division
-Collaborating on UTD Trends, a student course-planning platform, with a focus on product feedback, navigation, and user experience.
+### [Nebula Labs](https://github.com/UTDNebula)  
+![Product Management](https://img.shields.io/badge/Product_Management-243b69?style=flat-square) ![UT Dallas](https://img.shields.io/badge/UT_Dallas-b85c35?style=flat-square)
+Involved with Nebula Labs, a UT Dallas student organization developing software for students. Explore projects such as [UTD Clubs](https://github.com/UTDNebula/utd-clubs) and [Skedge](https://github.com/UTDNebula/skedge).
 
-AIS — AI Mentorship
-Contributing to MarketLens, an Amazon product analytics project that combines engineering with business-oriented decision support.
-Toolkit
-<div align="left">
-<img src="https://skillicons.dev/icons?i=python,cpp,git,github,vscode,fastapi,figma&perline=7" alt="Python, C++, Git, GitHub, VS Code, FastAPI, and Figma" />
-</div>
+**Project tech:** Next.js · TypeScript · React
 
-Data & ML · Pandas · Scikit-learn · Data Visualization · Exploratory Analysis
-Engineering · Python · C++ · REST APIs · Git
-Product · Product Discovery · Feature Prioritization · UX Feedback · Data-Informed Decisions
-Connect
-I'm interested in work where data, product, and real-world problems overlap.
+---
 
-GitHub · LinkedIn — add your profile URL 
-<!-- Replace the generic LinkedIn URL above with your own exact profile link. -->
+## Technical Skills
+
+<p>
+  <img src="https://skillicons.dev/icons?i=java,python,js,cpp,html,react,git,github,figma,vscode&perline=10" alt="Java, Python, JavaScript, C++, HTML, React, Git, GitHub, Figma and VS Code technology icons" />
+</p>
+
+
+**Programming:** `Java` · `Python` · `JavaScript` · `C++` · `SQL` · `HTML`
+
+**Frontend:** `React` · `Vite`
+
+**Data & AI:** `Pandas` · `Scikit-learn` · `XGBoost`
+
+**Design & Development:** `Figma` · `FigJam` · `Git` · `GitHub` · `VS Code`
+
+## Product Management
+
+![Research](https://img.shields.io/badge/Discover-243b69?style=flat-square) ![Prioritize](https://img.shields.io/badge/Prioritize-137c79?style=flat-square) ![Design](https://img.shields.io/badge/Design-6654a4?style=flat-square) ![Collaborate](https://img.shields.io/badge/Collaborate-4a607d?style=flat-square)
+
+
+- **Product Discovery:** User Research · Customer Interviews · Needfinding · Market Research
+- **Strategy & Planning:** Product Strategy · Requirements Gathering · Feature Prioritization · Agile Methodologies
+- **Design & Validation:** UI/UX Prototyping · Usability Testing
+- **Collaboration & Decisions:** Cross-functional Collaboration · Stakeholder Communication · Data-driven Decision Making
+
