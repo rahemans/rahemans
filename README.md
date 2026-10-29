@@ -1,8 +1,8 @@
 <p align="center"><img src="./assets/profile-banner.svg" alt="Product and Engineering — Building technology around real user needs" width="100%" /></p>
 
-<h1 align="center">Hi, I'm Arthur Holobaugh.</h1>
+<h1 align="center">Hi, I'm Raheel Mansury.</h1>
 
-<p align="center"><strong>Computer Science @ UT Dallas</strong></p>
+<p align="center"><strong>Data Science @ UT Dallas</strong></p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Product_Management-243b69?style=flat-square" alt="Product Management" />
@@ -19,11 +19,11 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/arthurholobaugh/">LinkedIn</a>
+  <a href="https://www.linkedin.com/in/raheel-mansury/">LinkedIn</a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/arthurholobaugh?tab=repositories">Projects</a>
+  <a href="https://github.com/rahemans?tab=repositories">Projects</a>
   &nbsp;·&nbsp;
-  <a href="mailto:arthurholobaugh@gmail.com">Contact</a>
+  <a href="mailto:raheel.mansury@gmail.com">Contact</a>
 </p>
 
 ---
