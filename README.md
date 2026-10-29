@@ -7,7 +7,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Product_Management-243b69?style=flat-square" alt="Product Management" />
   <img src="https://img.shields.io/badge/Software_Development-137c79?style=flat-square" alt="Software Development" />
-  <img src="https://img.shields.io/badge/UI%2FUX_Design-6654a4?style=flat-square" alt="UI/UX Design" />
+  <img src="https://img.shields.io/badge/UI%2FUX_Design-6654a4?style=flat-square" alt="Data Science" />
 </p>
 
 <p align="center">
