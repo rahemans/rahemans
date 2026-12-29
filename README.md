@@ -32,11 +32,12 @@
 
 A selection of projects at the intersection of software development, product thinking, and user experience.
 
-### [MarketLens](https://github.com/arthurholobaugh/marketlens)  
-![AI & Data](https://img.shields.io/badge/AI_%26_Data-243b69?style=flat-square) ![In Development](https://img.shields.io/badge/In_Development-687289?style=flat-square)
-AI-powered product intelligence platform in development, designed to help Amazon sellers evaluate demand, competition, profitability, and launch risks.
+### [DFW Crash Map](https://github.com/rahemans/dfw-crash-map)
+![Python](https://img.shields.io/badge/Python-3776ab?style=flat-square) ![Streamlit](https://img.shields.io/badge/Streamlit-243b69?style=flat-square) ![Geospatial](https://img.shields.io/badge/Geospatial-137c79?style=flat-square)
 
-**Tech:** Python & JavaScript; React/Streamlit, FastAPI, and machine learning *(planned)*
+An interactive geospatial dashboard exploring TxDOT traffic crash records across the Dallas-Fort Worth area. Visualizes crash patterns and geographic hotspots to help identify where incidents are concentrated.
+
+**Tech:** Python · Streamlit · Pandas · Plotly · Geospatial Analysis
 
 ### [Headway](https://github.com/rahemans/Headway)
 ![React](https://img.shields.io/badge/React-087ea4?style=flat-square) ![Python](https://img.shields.io/badge/Python-3776ab?style=flat-square) ![Geospatial](https://img.shields.io/badge/Geospatial-137c79?style=flat-square)
@@ -44,8 +45,6 @@ AI-powered product intelligence platform in development, designed to help Amazon
 Interactive observatory for exploring the DART rail network. Visualizes scheduled service frequency, service gaps, station-level departures, and daily network patterns through an interactive map.
 
 **Tech:** Python · FastAPI · React · TypeScript · MapLibre GL JS · GTFS
-
-**Tech:** React · JavaScript · Vite
 
 ### [Nebula Labs](https://github.com/UTDNebula)  
 ![Product Management](https://img.shields.io/badge/Product_Management-243b69?style=flat-square) ![UT Dallas](https://img.shields.io/badge/UT_Dallas-b85c35?style=flat-square)
