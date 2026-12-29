@@ -38,9 +38,12 @@ AI-powered product intelligence platform in development, designed to help Amazon
 
 **Tech:** Python & JavaScript; React/Streamlit, FastAPI, and machine learning *(planned)*
 
-### [Shopping Hub](https://github.com/arthurholobaugh/ShoppingHub)  
-![React](https://img.shields.io/badge/React-087ea4?style=flat-square) ![Human-Centered Design](https://img.shields.io/badge/Human--Centered_Design-6654a4?style=flat-square)
-Accessible shopping experience focused on intuitive product discovery, side-by-side comparison, and informed buying decisions.
+### [Headway](https://github.com/rahemans/Headway)
+![React](https://img.shields.io/badge/React-087ea4?style=flat-square) ![Python](https://img.shields.io/badge/Python-3776ab?style=flat-square) ![Geospatial](https://img.shields.io/badge/Geospatial-137c79?style=flat-square)
+
+Interactive observatory for exploring the DART rail network. Visualizes scheduled service frequency, service gaps, station-level departures, and daily network patterns through an interactive map.
+
+**Tech:** Python · FastAPI · React · TypeScript · MapLibre GL JS · GTFS
 
 **Tech:** React · JavaScript · Vite
 
